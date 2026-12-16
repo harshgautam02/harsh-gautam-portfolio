@@ -1,0 +1,217 @@
+{
+  "templateId": "freelancer",
+  "content": {
+    "resumeDownloadEnabled": true,
+    "resumeDownloadUrl": "/assets/harsh-gautam-resume.pdf",
+    "personal": {
+      "fullName": "Harsh Gautam",
+      "title": "AI Tester | Python Developer",
+      "email": "harshgautam9769@gmail.com",
+      "phone": "+91 9769193708",
+      "location": "Mumbai",
+      "website": "https://www.linkedin.com/in/harsh-gautam-516b2242b/",
+      "avatar": "https://avatars.githubusercontent.com/u/223425808?v=4"
+    },
+    "hero": {
+      "eyebrow": "",
+      "headline": "Harsh Gautam",
+      "subheadline": "Aspiring AI Tester and Python Developer building practical, user-friendly solutions with Python, AI, and full-stack web technologies.",
+      "primaryLabel": "View my work",
+      "primaryHref": "#pf-projects",
+      "secondaryLabel": "Get in touch",
+      "secondaryHref": "#pf-contact"
+    },
+    "about": {
+      "body": "Seeking an opportunity as an AI Tester and Python Developer to apply Python programming, AI testing, and problem-solving skills while gaining practical experience and contributing to innovative projects.\n\nCurrently training in Python full-stack development, with a focus on responsive web applications, APIs, databases, and building efficient, user-friendly software."
+    },
+    "skills": [
+      {
+        "id": "nu0hfma6qv",
+        "name": "Languages & development",
+        "items": [
+          "Python",
+          "C",
+          "C++",
+          "Java",
+          "HTML",
+          "CSS",
+          "CSS3"
+        ]
+      },
+      {
+        "id": "xatqnxyaey",
+        "name": "AI & tools",
+        "items": [
+          "Artificial Intelligence",
+          "JavaScript",
+          "Django / Flask",
+          "MySQL",
+          "Git / GitHub",
+          "OpenCV"
+        ]
+      }
+    ],
+    "experience": [
+      {
+        "id": "python-full-stack-training",
+        "company": "Coder Technologies",
+        "role": "Python Full Stack Developer — Training",
+        "start": "Nov 2026",
+        "end": "Present",
+        "location": "Virtual",
+        "summary": "Training in Python programming, front-end and back-end development, database management, and web technologies. Developing responsive applications with HTML, CSS, JavaScript, Python, Django/Flask, and MySQL, with exposure to REST APIs, debugging, problem-solving, and Git/GitHub.",
+        "bullets": []
+      }
+    ],
+    "education": [
+      {
+        "id": "higher-secondary",
+        "school": "Maharashtra State Board of Secondary and Higher Secondary Education",
+        "degree": "Senior Secondary (XII) · Science (HSC)",
+        "start": "",
+        "end": "2023",
+        "details": "Percentage: 62.50%"
+      },
+      {
+        "id": "secondary",
+        "school": "People's Welfare Society's High School, Sion",
+        "degree": "Secondary (X)",
+        "start": "",
+        "end": "2020",
+        "details": "Maharashtra State Board of Secondary and Higher Secondary Education · Percentage: 56.80%"
+      }
+    ],
+    "projects": [
+      {
+        "id": "xnea8604vt",
+        "name": "Text-to-Speech Converter",
+        "description": "Text-to-Speech Converter is a simple Python project that converts written text into spoken audio using text-to-speech technology. It provides an easy way to listen to any text.",
+        "url": "",
+        "repo": "https://github.com/harshgautam02/Text-to-speech",
+        "tags": ["Python", "Text-to-Speech"],
+        "featured": true
+      },
+      {
+        "id": "bt6l2t04vt",
+        "name": "Movie Recommender",
+        "description": "A simple program that helps you find a movie to match your mood and genre preferences, from action and drama to comedy and horror.",
+        "url": "",
+        "repo": "https://github.com/harshgautam02/movie-recommender",
+        "tags": ["Python", "Recommendations"],
+        "featured": true
+      },
+      {
+        "id": "x50zbz04vt",
+        "name": "AirCanvas",
+        "description": "Gesture-controlled virtual drawing application built with Python and OpenCV, enabling real-time hand tracking and touch-free interaction with a digital canvas.",
+        "url": "",
+        "repo": "https://github.com/harshgautam02/AirCanvas",
+        "tags": ["Python", "OpenCV", "Computer Vision"],
+        "featured": true
+      }
+    ],
+    "certifications": [],
+    "achievements": [],
+    "services": [],
+    "testimonials": [],
+    "contact": {
+      "body": "Interested in AI testing, Python development, and full-stack opportunities. Feel free to get in touch.",
+      "availability": "Open to opportunities",
+      "ctaLabel": "Email me"
+    },
+    "socials": [
+      {
+        "id": "0gcx0va6qv",
+        "label": "GitHub",
+        "url": "https://github.com/harshgautam02"
+      },
+      {
+        "id": "26nchgag0i",
+        "label": "LinkedIn",
+        "url": "https://www.linkedin.com/in/harsh-gautam-516b2242b"
+      }
+    ],
+    "custom": [],
+    "sections": [
+      {
+        "id": "about",
+        "type": "about",
+        "title": "About",
+        "visible": true
+      },
+      {
+        "id": "skills",
+        "type": "skills",
+        "title": "Skills",
+        "visible": true
+      },
+      {
+        "id": "projects",
+        "type": "projects",
+        "title": "Projects",
+        "visible": true
+      },
+      {
+        "id": "experience",
+        "type": "experience",
+        "title": "Training",
+        "visible": true
+      },
+      {
+        "id": "education",
+        "type": "education",
+        "title": "Education",
+        "visible": true
+      },
+      {
+        "id": "certifications",
+        "type": "certifications",
+        "title": "Certifications",
+        "visible": true
+      },
+      {
+        "id": "achievements",
+        "type": "achievements",
+        "title": "Achievements",
+        "visible": true
+      },
+      {
+        "id": "contact",
+        "type": "contact",
+        "title": "Contact",
+        "visible": true
+      }
+    ],
+    "meta": {
+      "generationMode": "manual",
+      "aiSections": []
+    }
+  },
+  "design": {
+    "headingFont": "manrope",
+    "bodyFont": "manrope",
+    "headingScale": 1,
+    "bodySize": 16,
+    "headingWeight": 800,
+    "bodyWeight": 400,
+    "lineHeight": 1.65,
+    "letterSpacing": -0.02,
+    "colors": {
+      "primary": "#1d1d1f",
+      "secondary": "#5f6368",
+      "accent": "#e8552d",
+      "background": "#ffffff",
+      "text": "#1d1d1f",
+      "surface": "#f5f3ef",
+      "border": "#e7e2d9"
+    },
+    "contentWidth": 1080,
+    "sectionSpacing": 96,
+    "radius": 18,
+    "cardStyle": "raised",
+    "navStyle": "bar",
+    "heroLayout": "left",
+    "projectGrid": "2",
+    "imageStyle": "rounded"
+  }
+}
