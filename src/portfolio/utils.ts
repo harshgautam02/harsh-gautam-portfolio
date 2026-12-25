@@ -19,7 +19,7 @@ export function safeUrl(raw: string | undefined | null): string {
 
 export function safeResumeUrl(raw: string | undefined | null): string {
   const value = (raw ?? "").trim();
-  return /^\/(?:p\/[a-z0-9-]+\/resume|api\/resume\/[0-9a-f-]{36}\/download|assets\/[\w.-]+\.pdf)$/i.test(value) ? value : "";
+  return /^(?:\/|\.\/)?(?:p\/[a-z0-9-]+\/resume|api\/resume\/[0-9a-f-]{36}\/download|assets\/[\w.-]+\.pdf)$/i.test(value) ? value : "";
 }
 
 /** Image sources: https URLs, relative asset paths, or small raster data URLs. */

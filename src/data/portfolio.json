@@ -2,7 +2,7 @@
   "templateId": "freelancer",
   "content": {
     "resumeDownloadEnabled": true,
-    "resumeDownloadUrl": "/assets/harsh-gautam-resume.pdf",
+    "resumeDownloadUrl": "assets/harsh-gautam-resume.pdf",
     "personal": {
       "fullName": "Harsh Gautam",
       "title": "AI Tester | Python Developer",
@@ -63,24 +63,7 @@
         "bullets": []
       }
     ],
-    "education": [
-      {
-        "id": "higher-secondary",
-        "school": "Maharashtra State Board of Secondary and Higher Secondary Education",
-        "degree": "Senior Secondary (XII) · Science (HSC)",
-        "start": "",
-        "end": "2023",
-        "details": "Percentage: 62.50%"
-      },
-      {
-        "id": "secondary",
-        "school": "People's Welfare Society's High School, Sion",
-        "degree": "Secondary (X)",
-        "start": "",
-        "end": "2020",
-        "details": "Maharashtra State Board of Secondary and Higher Secondary Education · Percentage: 56.80%"
-      }
-    ],
+    "education": [],
     "projects": [
       {
         "id": "xnea8604vt",
@@ -155,12 +138,6 @@
         "id": "experience",
         "type": "experience",
         "title": "Training",
-        "visible": true
-      },
-      {
-        "id": "education",
-        "type": "education",
-        "title": "Education",
         "visible": true
       },
       {
